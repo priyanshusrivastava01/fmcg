@@ -29,7 +29,7 @@ const Navbar = () => {
             }}
             className="flex-shrink-0 cursor-pointer hover:opacity-90 transition-opacity"
           >
-            <img src={logo} alt="Vardha" className="h-14 w-auto" />
+            <img src={logo} alt="Vardha FMCG" className="h-10 sm:h-12 md:h-14 w-auto max-w-full object-contain" />
           </a>
 
           {/* Desktop Navigation */}

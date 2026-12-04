@@ -9,7 +9,7 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           <div>
-            <img src={logo} alt="Vardha Logo" className="h-16 w-auto mb-6" />
+            <img src={logo} alt="Vardha FMCG Logo" className="h-12 sm:h-14 md:h-16 w-auto max-w-full object-contain mb-6" />
             <p className="text-gray-400 text-sm leading-relaxed">
               Delivering excellence and quality products across the nation for over 30 years. Your trusted partner in FMCG distribution.
             </p>
