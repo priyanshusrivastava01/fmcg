@@ -46,7 +46,17 @@ const Footer = () => {
         
         <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500 pb-20 md:pb-0">
           <p className="text-center md:text-left">&copy; {new Date().getFullYear()} Vardha FMCG. All rights reserved.</p>
-          <p className="mt-4 md:mt-0 text-center md:text-right"></p>
+          <p className="mt-4 md:mt-0 text-center md:text-right">
+            Designed and Developed by{' '}
+            <a
+              href="https://web.vardha.live"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-green-400 hover:text-green-300 transition-colors underline-offset-4 hover:underline"
+            >
+              Vardha Technologies
+            </a>
+          </p>
         </div>
       </div>
     </footer>
